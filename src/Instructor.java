@@ -1,3 +1,4 @@
+
 import java.util.ArrayList;
 
 public class Instructor {
@@ -11,7 +12,7 @@ public class Instructor {
         this.instructorId = instructorId;
         this.instructorNom = instructorNom;
         this.instructorSpecialisation = instructorSpecialisation;
-        this.assignedcourses = new ArrayList<Cours>();
+        this.assignedcourses = new ArrayList<>();
     }
 
 
@@ -24,11 +25,17 @@ public class Instructor {
     public void setInstructorNom(){this.instructorNom = instructorNom;}
     public void setInstructorSpecialisation(){this.instructorSpecialisation = instructorSpecialisation;}
 
-    public void ajouterCours(Cours c)(){
-        assignedcourses.add(Cours c);
+    public void assignCours(Cours cours){assignedcourses.add(cours);}
+
+
+    public void showcourses(){
+
+        System.out.println("instructor: " + instructorNom +"\n specialty: "+ instructorSpecialisation);
+        System.out.println("====assigned courses====");
+        for (Cours c : assignedcourses){
+            System.out.println("-" + c.Displayinfo());
+        }
     }
-
-
 
 }
 

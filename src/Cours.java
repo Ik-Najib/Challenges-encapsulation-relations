@@ -17,6 +17,10 @@ public Cours(int coursId, String coursTitre, String coursDesc){
     public void setCoursTitre(String coursTitre) {this.coursTitre = coursTitre;}
     public void setCoursDesc(String coursDesc) {this.coursDesc = coursDesc;}
 
+    @Override
+    public String toString() {
+        return "Cours [ID = " + coursId + ", Titre = " + coursTitre + ", description = " + coursDesc + "]";
+    }
 
     public String Displayinfo(){
         return "Cours [ID = " + coursId + ", Titre = " + coursTitre + ", description = "+ coursDesc+ "]";
